@@ -325,11 +325,7 @@ function renderReports() {
     ? lowItems.map((s) => `<li><strong>${s.name}</strong>: ${s.quantity} / min ${s.minLevel} ${s.unit}</li>`).join("")
     : "<li>All ingredients are above minimum level.</li>";
 }
-
 // Initial render (shows menu even before Firestore is connected)
 renderMenu();
 renderOrderSelects();
 refreshAll().catch(() => {});
-```[cite: 2]
-
-Kaydettikten sonra **20 görseli** (`images/dish-01.svg` – `images/dish-20.svg`) eklemen gerekecek[cite: 1, 6, 25]; istersen tek tek `images/dish-01.svg` açarak veya **Dosya yükle** ile içindeki dosyaları ekleyip **GitHub Pages**'i açalım.
