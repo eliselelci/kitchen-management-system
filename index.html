@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Osteria Sole e Sale — Kitchen Management System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <div class="logo">OSS</div>
+        <div>
+          <h1 id="restaurantName">Osteria Sole e Sale</h1>
+          <p id="restaurantTagline">Seasonal Italian Kitchen — Cloud Firestore Management System</p>
+        </div>
+      </div>
+      <div style="display:flex; gap:0.5rem; align-items:center;">
+        <button id="loadDataBtn" class="btn btn-light">Load data</button>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <button data-tab="menu" class="active">Menu (20)</button>
+    <button data-tab="newOrder">New Order</button>
+    <button data-tab="kitchen">Kitchen Screen</button>
+    <button data-tab="stock">Stock Tracking</button>
+    <button data-tab="reports">Reports</button>
+  </nav>
+
+  <main>
+    <div class="banner">
+      <p id="restaurantDesc" style="max-width:740px; font-size:0.9rem; color:#4f463c;"></p>
+      <span id="statusMsg" class="status-msg">Ready. Connect Firebase config in app.js, then click "Load data".</span>
+    </div>
+
+    <section id="menu" class="panel active">
+      <div id="menuGrid" class="grid"></div>
+    </section>
+
+    <section id="newOrder" class="panel">
+      <div class="form-box">
+        <label>Dish
+          <select id="orderDishSelect"></select>
+        </label>
+        <label>Quantity
+          <input id="orderQtyInput" type="number" min="1" value="1" />
+        </label>
+        <button id="addCartBtn" class="btn btn-outline">Add Item</button>
+        <button id="submitOrderBtn" class="btn btn-primary">Send Order to Kitchen</button>
+      </div>
+      <div id="cartPreview" class="card" style="padding:1rem;">No items added yet.</div>
+    </section>
+
+    <section id="kitchen" class="panel">
+      <div class="order-cols">
+        <div class="order-col">
+          <h3>New</h3>
+          <div id="colNew"></div>
+        </div>
+        <div class="order-col">
+          <h3>Preparing</h3>
+          <div id="colPreparing"></div>
+        </div>
+        <div class="order-col">
+          <h3>Ready</h3>
+          <div id="colReady"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="stock" class="panel">
+      <form id="deliveryForm" class="form-box">
+        <label>Ingredient
+          <select id="deliveryIngredient"></select>
+        </label>
+        <label>Added Quantity
+          <input id="deliveryQty" type="number" min="1" required />
+        </label>
+        <button type="submit" class="btn btn-olive">Add Delivery</button>
+      </form>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Ingredient</th>
+              <th>Quantity</th>
+              <th>Unit</th>
+              <th>Min Level</th>
+              <th>Storage Area</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="stockTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="reports" class="panel">
+      <div class="kpi-grid">
+        <div class="kpi"><div>Completed Orders</div><div id="kpiCompleted" class="val">0</div></div>
+        <div class="kpi"><div>Low-Stock Ingredients</div><div id="kpiLowStock" class="val">0</div></div>
+        <div class="kpi"><div>Total Menu Items</div><div id="kpiMenuCount" class="val">20</div></div>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:1rem;">
+        <div class="card" style="padding:1rem;">
+          <h3>Most Prepared Dishes</h3>
+          <ul id="topDishesList" style="margin-top:0.6rem; padding-left:1.2rem;"></ul>
+        </div>
+        <div class="card" style="padding:1rem;">
+          <h3>Low-Stock Alerts</h3>
+          <ul id="lowStockList" style="margin-top:0.6rem; padding-left:1.2rem;"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
