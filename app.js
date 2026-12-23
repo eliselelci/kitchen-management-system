@@ -7,14 +7,13 @@ import { RESTAURANT_INFO, MENU_ITEMS, INITIAL_STOCK } from "./data.js";
 // IMPORTANT: Replace the placeholder values below with your own Firebase project config!
 // Include your GitHub username (eliselci) in your Firebase project name.
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT.appspot.com",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyAU8h9szHtN2sNEkuhDOij-lS_cZhL7eSo",
+  authDomain: "elisnisaelelci-73072.firebaseapp.com",
+  projectId: "elisnisaelelci-73072",
+  storageBucket: "elisnisaelelci-73072.firebasestorage.app",
+  messagingSenderId: "80081186873",
+  appId: "1:80081186873:web:db869fa2797086ad84dde8"
 };
-
 const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
 
