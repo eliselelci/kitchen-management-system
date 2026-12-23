@@ -117,6 +117,15 @@
     </section>
   </main>
 
+  <!-- Hata olursa durum kutusuna yazar -->
+  <script>
+    window.addEventListener("error", function (e) {
+      var box = document.getElementById("statusMsg");
+      box.textContent = e.message
+        ? "HATA: " + e.message + " | " + e.filename + " | satır " + e.lineno
+        : "HATA: dosya yüklenemedi (app.js, data.js veya Firebase bağlantısı)";
+    }, true);
+  </script>
   <script type="module" src="app.js"></script>
 </body>
 </html>
