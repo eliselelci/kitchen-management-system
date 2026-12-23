@@ -17,7 +17,7 @@ export const MENU_ITEMS = [
     description: "Toasted rustic sourdough rubbed with garlic, topped with diced ripe tomatoes, fresh basil, and extra-virgin olive oil.",
     price: 8.5,
     prepTime: 8,
-    photoPath: "images/dish-01.svg",
+    photoPath: "images1.jpg",
     recipe: [
       { ingredient: "Sourdough Bread", qty: 2, unit: "slice" },
       { ingredient: "Tomato", qty: 120, unit: "g" },
@@ -33,7 +33,7 @@ export const MENU_ITEMS = [
     description: "Layered vine tomatoes and creamy buffalo mozzarella finished with basil leaves, sea salt, and olive oil.",
     price: 10.0,
     prepTime: 6,
-    photoPath: "images/dish-02.svg",
+    photoPath: "images2.jpg",
     recipe: [
       { ingredient: "Tomato", qty: 150, unit: "g" },
       { ingredient: "Mozzarella", qty: 125, unit: "g" },
@@ -48,7 +48,7 @@ export const MENU_ITEMS = [
     description: "Golden crispy risotto balls stuffed with melted mozzarella and slow-cooked tomato ragù.",
     price: 11.5,
     prepTime: 14,
-    photoPath: "images/dish-03.svg",
+    photoPath: "images3.jpg",
     recipe: [
       { ingredient: "Arborio Rice", qty: 100, unit: "g" },
       { ingredient: "Mozzarella", qty: 40, unit: "g" },
@@ -64,7 +64,7 @@ export const MENU_ITEMS = [
     description: "Hearty Tuscan vegetable soup with seasonal greens, diced tomatoes, zucchini, and aromatic herbs.",
     price: 9.5,
     prepTime: 15,
-    photoPath: "images/dish-04.svg",
+    photoPath: "images4.jpg",
     recipe: [
       { ingredient: "Tomato", qty: 100, unit: "g" },
       { ingredient: "Zucchini", qty: 80, unit: "g" },
@@ -80,7 +80,7 @@ export const MENU_ITEMS = [
     description: "Al dente spaghetti tossed in a bright San Marzano tomato sauce with garlic, basil, and Parmigiano.",
     price: 13.0,
     prepTime: 12,
-    photoPath: "images/dish-05.svg",
+    photoPath: "images5.jpg",
     recipe: [
       { ingredient: "Spaghetti", qty: 110, unit: "g" },
       { ingredient: "Tomato Sauce", qty: 120, unit: "ml" },
@@ -96,7 +96,7 @@ export const MENU_ITEMS = [
     description: "Silky egg fettuccine emulsified with cultured butter, heavy cream, and aged Parmigiano Reggiano.",
     price: 14.5,
     prepTime: 12,
-    photoPath: "images/dish-06.svg",
+    photoPath: "images6.jpg",
     recipe: [
       { ingredient: "Fettuccine", qty: 110, unit: "g" },
       { ingredient: "Butter", qty: 25, unit: "g" },
@@ -111,7 +111,7 @@ export const MENU_ITEMS = [
     description: "Tubular penne pasta coated in a fiery garlic, chili flake, and crushed tomato sauce with parsley.",
     price: 13.5,
     prepTime: 12,
-    photoPath: "images/dish-07.svg",
+    photoPath: "images7.jpg",
     recipe: [
       { ingredient: "Penne", qty: 110, unit: "g" },
       { ingredient: "Tomato Sauce", qty: 130, unit: "ml" },
@@ -126,7 +126,7 @@ export const MENU_ITEMS = [
     description: "Baked layers of pasta sheets, slow-simmered beef ragù, creamy béchamel, and grated Parmigiano.",
     price: 17.0,
     prepTime: 22,
-    photoPath: "images/dish-08.svg",
+    photoPath: "images8.jpg",
     recipe: [
       { ingredient: "Lasagna Sheets", qty: 100, unit: "g" },
       { ingredient: "Ground Beef", qty: 120, unit: "g" },
@@ -142,7 +142,7 @@ export const MENU_ITEMS = [
     description: "Creamy Arborio risotto cooked gradually in broth with sautéed mushrooms, butter, and aged cheese.",
     price: 16.0,
     prepTime: 20,
-    photoPath: "images/dish-09.svg",
+    photoPath: "images9.jpg",
     recipe: [
       { ingredient: "Arborio Rice", qty: 110, unit: "g" },
       { ingredient: "Mushrooms", qty: 100, unit: "g" },
@@ -158,7 +158,7 @@ export const MENU_ITEMS = [
     description: "Pillow-soft potato gnocchi coated in aromatic basil pesto, olive oil, and Parmigiano shavings.",
     price: 15.0,
     prepTime: 10,
-    photoPath: "images/dish-10.svg",
+    photoPath: "images10.jpg",
     recipe: [
       { ingredient: "Gnocchi", qty: 150, unit: "g" },
       { ingredient: "Pesto Sauce", qty: 45, unit: "g" },
@@ -173,7 +173,7 @@ export const MENU_ITEMS = [
     description: "Hand-stretched thin crust baked with crushed tomatoes, fior di latte mozzarella, and fresh basil.",
     price: 14.0,
     prepTime: 12,
-    photoPath: "images/dish-11.svg",
+    photoPath: "images11.jpg",
     recipe: [
       { ingredient: "Pizza Dough", qty: 250, unit: "g" },
       { ingredient: "Tomato Sauce", qty: 90, unit: "ml" },
@@ -188,7 +188,7 @@ export const MENU_ITEMS = [
     description: "Crisp wood-fired style crust topped with spicy Italian salami, tomato sauce, and melted mozzarella.",
     price: 16.5,
     prepTime: 13,
-    photoPath: "images/dish-12.svg",
+    photoPath: "images12.jpg",
     recipe: [
       { ingredient: "Pizza Dough", qty: 250, unit: "g" },
       { ingredient: "Tomato Sauce", qty: 90, unit: "ml" },
@@ -203,7 +203,7 @@ export const MENU_ITEMS = [
     description: "Rich white pizza blending mozzarella, aged Parmigiano, creamy ricotta, and tangy Gorgonzola.",
     price: 16.0,
     prepTime: 12,
-    photoPath: "images/dish-13.svg",
+    photoPath: "images13.jpg",
     recipe: [
       { ingredient: "Pizza Dough", qty: 250, unit: "g" },
       { ingredient: "Mozzarella", qty: 80, unit: "g" },
@@ -219,7 +219,7 @@ export const MENU_ITEMS = [
     description: "Thin crust pizza layered with tomato sauce, mozzarella, roasted mushrooms, and cured ham.",
     price: 17.0,
     prepTime: 13,
-    photoPath: "images/dish-14.svg",
+    photoPath: "images14.jpg",
     recipe: [
       { ingredient: "Pizza Dough", qty: 250, unit: "g" },
       { ingredient: "Tomato Sauce", qty: 85, unit: "ml" },
@@ -235,7 +235,7 @@ export const MENU_ITEMS = [
     description: "Pan-seared breaded chicken cutlet glazed with tomato sauce, baked mozzarella, and fresh basil.",
     price: 18.5,
     prepTime: 18,
-    photoPath: "images/dish-15.svg",
+    photoPath: "images15.jpg",
     recipe: [
       { ingredient: "Chicken Breast", qty: 180, unit: "g" },
       { ingredient: "Breadcrumbs", qty: 40, unit: "g" },
@@ -251,7 +251,7 @@ export const MENU_ITEMS = [
     description: "Tender chicken medallions wrapped with prosciutto and butter-seared until golden and savory.",
     price: 19.5,
     prepTime: 16,
-    photoPath: "images/dish-16.svg",
+    photoPath: "images16.jpg",
     recipe: [
       { ingredient: "Chicken Breast", qty: 170, unit: "g" },
       { ingredient: "Prosciutto", qty: 40, unit: "g" },
@@ -266,7 +266,7 @@ export const MENU_ITEMS = [
     description: "Oven-baked layered eggplant with rich tomato sauce, mozzarella, and toasted Parmigiano crust.",
     price: 15.5,
     prepTime: 20,
-    photoPath: "images/dish-17.svg",
+    photoPath: "images17.jpg",
     recipe: [
       { ingredient: "Eggplant", qty: 200, unit: "g" },
       { ingredient: "Tomato Sauce", qty: 120, unit: "ml" },
@@ -282,7 +282,7 @@ export const MENU_ITEMS = [
     description: "Chilled espresso-soaked ladyfingers layered with whipped mascarpone cream and dark cocoa powder.",
     price: 9.0,
     prepTime: 5,
-    photoPath: "images/dish-18.svg",
+    photoPath: "images18.jpg",
     recipe: [
       { ingredient: "Ladyfingers", qty: 40, unit: "g" },
       { ingredient: "Mascarpone", qty: 80, unit: "g" },
@@ -297,7 +297,7 @@ export const MENU_ITEMS = [
     description: "Silky vanilla cream pudding gently set and served chilled with a glossy berry drizzle.",
     price: 8.5,
     prepTime: 5,
-    photoPath: "images/dish-19.svg",
+    photoPath: "images19.jpg",
     recipe: [
       { ingredient: "Heavy Cream", qty: 120, unit: "ml" },
       { ingredient: "Milk", qty: 50, unit: "ml" },
@@ -311,7 +311,7 @@ export const MENU_ITEMS = [
     description: "Crisp pastry shells filled to order with lightly sweetened ricotta cream and dark cocoa dust.",
     price: 9.0,
     prepTime: 6,
-    photoPath: "images/dish-20.svg",
+    photoPath: "images20.jpg",
     recipe: [
       { ingredient: "Ricotta", qty: 90, unit: "g" },
       { ingredient: "Sugar", qty: 20, unit: "g" },
@@ -361,6 +361,3 @@ export const INITIAL_STOCK = [
   { id: "sugar", name: "Sugar", quantity: 2000, unit: "g", minLevel: 400, storageArea: "dry storage" },
   { id: "flour", name: "Flour", quantity: 3000, unit: "g", minLevel: 600, storageArea: "dry storage" }
 ];
-```[cite: 5]
-
-Kaydedince yaz, son dosya olan **`app.js`** kodunu vereyim.
